@@ -6,8 +6,7 @@ From http://man7.org/linux/man-pages/man5/proc.5.html :
 
        hidepid=n (since Linux 3.3)
               This option controls who can access the information in
-              /proc/[pid] directories.  The argument, n, is one of the fol‐
-              lowing values:
+              /proc/[pid] directories.
 ```
 
 If you use `hidepid=1` or `hidepid=2` for your `/proc` filesystem, earlyoom running as a normal user can no longer see (`hidepid=2`) or look at the memory usage (`hidepid=1`) of running processes.
