@@ -10,7 +10,7 @@ From http://man7.org/linux/man-pages/man5/proc.5.html :
               lowing values:
 ```
 
-If you use hidepid=1 or hidepid=2 for your /proc filesystem, earlyoom running as a normal user can no longer see (hidepid=2) or look at the memory usage (hidepid=1) of running processes.
+If you use `hidepid=1` or `hidepid=2` for your `/proc` filesystem, earlyoom running as a normal user can no longer see (`hidepid=2`) or look at the memory usage (`hidepid=1`) of running processes.
 
 To make it work, you can either run earlyoom as root, or do this (from [https://github.com/rfjakob/earlyoom/issues/161](https://github.com/rfjakob/earlyoom/issues/161#issuecomment-592881658)): 
 
