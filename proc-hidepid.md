@@ -14,3 +14,10 @@ If you use `hidepid=1` or `hidepid=2` for your `/proc` filesystem, earlyoom runn
 To make it work, you can either run earlyoom as root, or do this (from [https://github.com/rfjakob/earlyoom/issues/161](https://github.com/rfjakob/earlyoom/issues/161#issuecomment-592881658)): 
 
 > Mount proc with `hidepid=2,gid=adm` and set `SupplementaryGroups=adm` in the unit, and it works well with systemd 232.
+
+To override the default settings, create file */etc/systemd/system/earlyoom.service.d/override.conf* and change service. For example, to run as root, override.conf should contain:
+
+```
+[Service]
+DynamicUser=false
+```
